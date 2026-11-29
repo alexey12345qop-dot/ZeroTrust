@@ -48,4 +48,5 @@ The project is under active development.
 
 ## License
 
-License information will be added after the project license is selected.
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
