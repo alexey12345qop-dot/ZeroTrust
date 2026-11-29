@@ -6,16 +6,30 @@
 
 Zero Trust uses Android's Call Screening Service to filter incoming calls based on the user's contact list.
 
-The application provides a simple interface for enabling and disabling call screening.
+The application features an animated spiral that acts as a visual indicator of the call screening status.
 
 ## Features
 
 - Incoming call screening.
 - Contact-based call filtering.
 - Automatic rejection of calls from numbers not saved in contacts.
-- Option to enable or disable call screening.
+- Animated spiral indicating the current application status.
+- Enable and disable call screening by tapping the π (Pi) symbol.
 - Minimalist dark user interface.
 - Built with Kotlin and Jetpack Compose.
+
+## Visual Indicator and Controls
+
+The animated spiral represents the current call screening status:
+
+- **Spiral rotating:** Call screening is enabled and the application is active.
+- **Spiral inactive:** Call screening is disabled.
+
+The π (Pi) symbol in the center of the screen is the main control.
+
+Tap the π symbol to enable or disable call screening.
+
+The spiral's animation changes automatically to reflect the current status.
 
 ## How It Works
 
@@ -40,7 +54,7 @@ When call screening is disabled, incoming calls are allowed without contact-base
 2. Open Zero Trust.
 3. Grant permission to access contacts.
 4. Assign the Android Call Screening role to the application.
-5. Enable call screening using the application interface.
+5. Tap the π symbol to enable call screening.
 
 ## Build from Source
 
